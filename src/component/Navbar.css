@@ -454,3 +454,24 @@ body.dark-mode .scroll-to-top-btn:hover {
     font-size: 1rem;
   }
 }
+
+
+@media (max-width: 991.98px) {
+  /* ... your existing collapse styles ... */
+
+  /* Change Login/Signup/Nav links to dark color on mobile white background */
+  .enhanced-navbar .navbar-nav-enhanced .nav-link {
+    color: #2d3748 !important; /* Dark slate color for better readability */
+  }
+
+  /* Keep them light/blue when in dark mode even on mobile */
+  body.dark-mode .enhanced-navbar .navbar-nav-enhanced .nav-link {
+    color: #f7fafc !important;
+  }
+  
+  /* Optional: Add a hover effect for mobile */
+  .enhanced-navbar .navbar-nav-enhanced .nav-link:hover {
+    background: rgba(102, 126, 234, 0.1) !important;
+    color: #667eea !important;
+  }
+}
